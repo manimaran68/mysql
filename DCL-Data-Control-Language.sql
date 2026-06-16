@@ -1,0 +1,10 @@
+-- GRANT
+GRANT SELECT ON students TO user1;
+GRANT INSERT, UPDATE ON students TO user1;
+GRANT ALL PRIVILEGES ON students TO user1;
+
+-- REVOKE
+REVOKE SELECT ON students FROM user1;
+REVOKE INSERT, UPDATE ON students FROM user1;
+
+
